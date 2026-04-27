@@ -1,0 +1,9 @@
+{
+  "appId": "com.haaaq.truth",
+  "appName": "HaaaQ",
+  "webDir": "www",
+  "server": {
+    "url": "https://haaaaq.com",
+    "cleartext": true
+  }
+}
